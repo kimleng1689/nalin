@@ -15,11 +15,11 @@ const second = 1000,
   minute = second * 60,
   hour = minute * 60,
   day = hour * 24;
-let countDown = new Date('Oct 22, 2023 00:00:00').getTime(),
+let countDown = new Date('Sept 19, 2025 00:00:00').getTime(),
   x = setInterval(function () {
     let now = new Date().getTime(),
       distance = countDown - now;
-    // document.getElementById('days').innerText = Math.floor(distance / (day)),
+    document.getElementById('days').innerText = Math.floor(distance / (day)),
     document.getElementById('hours').innerText = Math.floor(distance / (hour)),
       document.getElementById('minutes').innerText = Math.floor((distance % (hour)) / (minute)),
       document.getElementById('seconds').innerText = Math.floor((distance % (minute)) / second);
@@ -154,18 +154,18 @@ const _slideEnam = function () {
 
 
 new TypeIt("#teks1", {
-  strings: ["Hello everyone, Today is a very special day because we are celebrating the birthday of someone truly amazing Hak Nalin.", "Nalin, on this special day, I want to take a moment to tell you how much you mean to everyone around you.", "You are kind, caring, and always bring positive energy wherever you go. Your smile lights up a room, and your warm heart inspires those who know you.", "On your birthday, I wish you all the happiness and success that life can offer. May your days be filled with love from your family, support from your friends, and endless opportunities to chase your dreams. I hope that this year brings you not only achievements but also moments of joy, laughter, and unforgettable memories." , "So, here’s to you, Hak Nalin. May your birthday be the start of an incredible new chapter filled with blessings, good health, and happiness. Enjoy every moment of your special day."],
+  strings: ["Hello everyone, Today is a very special day because we are celebrating the birthday of someone truly amazing Hak Nalin.", "Nalin, on this special day, I want to take a moment to tell you how much you mean to everyone around you.", "You are kind, caring, and always bring positive energy wherever you go. Your smile lights up a room, and your warm heart inspires those who know you.", "On your birthday, I wish you all the happiness and success that life can offer. May your days be filled with love from your family, support from your friends, and endless opportunities to chase your dreams. I hope that this year brings you not only achievements but also moments of joy, laughter, and unforgettable memories." ],
   startDelay: 4000,
   speed: 75,
   waitUntilVisible: true
 }).go();
 
-// new TypeIt("#teks2", {
-//   strings: ["Dengan ataupun tanpaku, semoga semesta selalu membahagiakan kamu bagimanapun caranya.", " ", "barakallah fi umrik, terima kasih sudah bertahan sampai sejauh ini.", " ", "- Wish all you the best"],
-//   startDelay: 2000,
-//   speed: 75,
-//   waitUntilVisible: true
-// }).go();
+new TypeIt("#teks2", {
+  strings: ["As you celebrate another year of life, remember how far you’ve come and how many lives you’ve touched. May you continue to grow, shine, and inspire everyone around you. Never stop believing in yourself, because you are capable of great things.", " ", "So, here’s to you, Hak Nalin. May your birthday be the start of an incredible new chapter filled with blessings, good health, and happiness. Enjoy every moment of your special day.", " ", "Happy Birthday, Hak Nalin! 🎉🎁🎂💐"],
+  startDelay: 2000,
+  speed: 75,
+  waitUntilVisible: true
+}).go();
 
 
 new TypeIt("#trims", {
